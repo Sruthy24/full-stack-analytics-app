@@ -1,0 +1,35 @@
+Backend Setup
+
+Install Packages
+
+npm init -y
+
+npm install express mongoose cors dotenv
+
+Create Project Structure
+
+controllers/
+
+models/
+
+routes/
+
+middleware/
+
+server.js
+
+Connect MongoDB Atlas
+
+Create REST APIs
+
+Dashboard Data
+
+Users
+
+Reports
+
+Analytics
+
+Commit
+
+git commit -m "Backend completed"
