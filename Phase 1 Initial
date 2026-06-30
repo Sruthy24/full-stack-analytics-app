@@ -1,0 +1,27 @@
+Phase 1: Project Setup
+
+Project Name:
+Full-Stack Analytics App
+
+Technology Stack
+
+Frontend
+- React.js
+
+Backend
+- Node.js
+- Express.js
+
+Database
+- MongoDB Atlas
+
+Charts
+- Chart.js
+
+Version Control
+- Git
+- GitHub
+
+Initial Commit
+
+git commit -m "Project initialized"
